@@ -6,11 +6,11 @@ This is NOT an academic paper, I will not go in depth into control theory, mathe
 
 In this guide I will cover:
 
-1. What a control system is and why we need it.
-2. Robot state and control vectors
-3. Performance and Stability.
-4. PID (Proportional Integral Derivative) controller
-5. Linear 1-dimensional control
-6. Linearization of non-linear systems
-7. Multiple control vectors, degrees of freedom
-8. Using symbolic math to create physical simulations and calculating control output
+1. What a control system is and why we need it?
+1. Robot state and control vectors
+1. Performance and Stability
+1. PID (Proportional Integral Derivative) controller
+1. Linear 1-dimensional control
+1. Linearization of non-linear systems
+1. Multiple control vectors, degrees of freedom
+1. Using symbolic math to create physical simulations and calculating control output
